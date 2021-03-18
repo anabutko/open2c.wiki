@@ -8,5 +8,14 @@ Open2C is written in chisel. It includes a modular library of the basic building
 
 The baseline system is a 2-level MESI with shared L2 cache. The implementation is based on the [MESI Two Level](https://www.gem5.org/documentation/general_docs/ruby/MESI_Two_Level/) model from gem5 Ruby Memory sub-system.
 
-![Open2C workflow: from the source code to simulation and hardware emulation](images/open2c-flow.png)
+### Workflow structure
+
+<img src="https://github.com/anabutko/open2c/blob/main/images/open2c-flow.png" width="833" height="270">
+
+### Authors
+
+[Anastasiia Butko](https://crd.lbl.gov/departments/computer-science/computer-architecture-group/staff/anastasiia-butko/) (Lawrence Berkeley National Laboratory), Albert Chen (University of Berkeley, CA), [Farzad Fatollahi-Fard](http://lbl.neofarz.com), David Donofrio, John Shalf (Lawrence Berkeley National Laboratory)
+
+### License
+TODO
 
